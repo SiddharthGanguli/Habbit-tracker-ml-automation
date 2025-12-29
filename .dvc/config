@@ -1,0 +1,5 @@
+[core]
+    remote = gdrive
+['remote "gdrive"']
+    url = gdrive://10pX9jyr30ZKzZ7h_8xnzLpOmFlj-2EJi
+    gdrive_use_service_account = false
