@@ -1,0 +1,22 @@
+artifact_path: /Users/siddharthaganguli/Desktop/Habit-tracker-main/src/mlruns/1/models/m-30d75a91ae6542228e7b7d9ba672d0f3/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.12
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.8.1
+model_id: m-30d75a91ae6542228e7b7d9ba672d0f3
+model_size_bytes: 1555
+model_uuid: m-30d75a91ae6542228e7b7d9ba672d0f3
+prompts: null
+run_id: bb95f279f891459c9e42cfb5ad94e136
+utc_time_created: '2025-12-29 13:52:31.167951'
